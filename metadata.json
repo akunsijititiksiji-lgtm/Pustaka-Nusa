@@ -1,0 +1,6 @@
+{
+  "name": "Suara Hening — Narasi Reflektif Bahasa Indonesia",
+  "description": "Studio suara perempuan berbahasa Indonesia bernada lembut, pelan, dan tenang untuk narasi reflektif Memayu Hayuning Diri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
